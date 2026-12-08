@@ -261,3 +261,13 @@ button span, .btn { -webkit-user-select: none; user-select: none; }
 .btn.got { background: var(--green-deep); }
 .btn.got::after { content: " ✓"; }
 @media (prefers-reduced-motion: reduce) { .q-in { animation: none !important; } }
+
+/* social links (8.12.2026): icons at the end of the home page, words in the footer */
+.follow { display: grid; gap: var(--s3); justify-items: start; margin-top: var(--s2); }
+.follow-title { font-weight: 700; margin: 0; }
+.social { list-style: none; margin: 0; padding: 0; display: flex; flex-wrap: wrap; gap: var(--s3); }
+.social-link { display: inline-grid; place-items: center; width: 52px; height: 52px; border-radius: 50%; background: var(--white); color: var(--ink); border: 2px solid var(--ink); transition: background .2s var(--ease), color .2s var(--ease); }
+.social-link svg { width: 26px; height: 26px; }
+.social-link:hover { background: var(--ink); color: var(--white); }
+.follow-foot { flex-basis: 100%; display: flex; flex-wrap: wrap; align-items: center; gap: 0 var(--s4); }
+.follow-foot p { margin: 0; }
